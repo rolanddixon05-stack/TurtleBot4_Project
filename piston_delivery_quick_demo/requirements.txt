@@ -1,0 +1,14 @@
+# Install INTO ~/motor_env only what is missing (README step 6 shows how to check first).
+# pip install -r requirements.txt
+adafruit-circuitpython-pca9685   # PCA9685 driver (your existing, working library)
+adafruit-blinka                  # board/busio used by the PCA9685 library
+adafruit-extended-bus            # optional: lets you pick the I2C bus number explicitly
+
+# Optional, only if you later install a home limit switch (menu 8 -> 5):
+# gpiozero
+# lgpio
+
+# NOT installed with pip:
+#   pixy (Pixy2 Python wrapper)  -> built from github.com/charmedlabs/pixy2 (README step 8)
+#   rclpy, std_msgs, nav_msgs, action_msgs, irobot_create_msgs -> come with ROS 2 Jazzy /
+#   the TurtleBot 4 software (source /opt/ros/jazzy/setup.bash)
